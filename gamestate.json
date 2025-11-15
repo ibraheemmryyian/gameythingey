@@ -1,0 +1,39 @@
+{
+  "player": {
+    "stats": {
+      "health": 100,
+      "hunger": 100,
+      "sanity": 100
+    },
+    "inventory": [
+      "a rusty knife",
+      "a half-empty bottle of water"
+    ]
+  },
+  "world": {
+    "location": "an abandoned gas station",
+    "description": "The air is thick with the smell of rust and decay. A single flickering light buzzes overhead. The windows are boarded up, but you can hear the faint groans of the undead outside.",
+    "time_of_day": "night"
+  },
+  "npcs": [
+    {
+      "name": "Old Man Hemlock",
+      "description": "A grizzled old man with a paranoid glint in his eyes. He clutches a rusty shotgun.",
+      "personality": "Paranoid, suspicious, but knowledgeable about the local area.",
+      "memories": [
+        "The player arrived at the gas station a few minutes ago."
+      ]
+    },
+    {
+      "name": "Mara",
+      "description": "A young woman with a determined look on her face. She seems resourceful and capable.",
+      "personality": "Brave, pragmatic, and a natural leader.",
+      "memories": [
+        "The player seems cautious, which is good."
+      ]
+    }
+  ],
+  "recent_events": [
+    "A horde of zombies passed by the gas station an hour ago."
+  ]
+}
